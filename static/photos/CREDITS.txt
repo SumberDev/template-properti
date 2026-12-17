@@ -1,0 +1,10 @@
+Foto demo dari Pixabay (pixabay.com/service/license-summary): gratis untuk penggunaan komersial, tanpa atribusi wajib.
+Foto hanya contoh isi demo. Ganti dengan foto usaha Anda sendiri sebelum dipakai sungguhan.
+
+foto-01.webp: foto oleh GregoryButler, pixabay.com/photos/large-home-residential-house-389271/
+foto-02.webp: foto oleh paulbr75, pixabay.com/photos/luxury-home-upscale-architecture-2409518/
+foto-03.webp: foto oleh paulbr75, pixabay.com/photos/luxury-home-upscale-architecture-2412145/
+foto-05.webp: foto oleh jeanvdmeulen, pixabay.com/photos/dining-room-living-room-modern-3108037/
+foto-06.webp: foto oleh ClickerHappy, pixabay.com/photos/living-room-couch-interior-room-2732939/
+foto-08.webp: foto oleh Pexels, pixabay.com/photos/apartments-architecture-balconies-1845884/
+foto-09.webp: foto oleh GHR, pixabay.com/photos/country-house-european-style-351623/

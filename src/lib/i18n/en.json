@@ -1,0 +1,867 @@
+{
+	"auth": {
+		"back": "Back to the website",
+		"demoNote": "Demo page: nothing is sent to a server.",
+		"roles": {
+			"owner": {
+				"name": "Owner",
+				"desc": "All listings, commission and transactions"
+			},
+			"agent": {
+				"name": "Agent",
+				"desc": "My prospects and viewing schedule"
+			},
+			"admin": {
+				"name": "Office admin",
+				"desc": "Paperwork, booking fees and schedule"
+			}
+		},
+		"login": {
+			"title": "Sign in to the Griya Senja panel",
+			"pick": "Who is signing in?",
+			"pin": "6-digit PIN",
+			"clear": "Clear all digits",
+			"back": "Delete",
+			"forgot": "Forgot your password?",
+			"submit": "Sign in",
+			"changeRole": "Change role",
+			"noAccount": "New office?",
+			"register": "Register your office",
+			"success": "Signed in. Have a good shift!"
+		},
+		"register": {
+			"title": "Register your office",
+			"progress": "Registration steps",
+			"steps": {
+				"office": "Office",
+				"owner": "Owner",
+				"confirm": "Confirm"
+			},
+			"office": "Office name",
+			"city": "City",
+			"size": "Number of agents",
+			"sizeOpt": "{n} agents",
+			"passwordHint": "At least 8 characters.",
+			"agree": "I accept the terms of service and privacy policy.",
+			"next": "Continue",
+			"prev": "Back",
+			"submit": "Create office panel",
+			"haveAccount": "Already registered?",
+			"login": "Sign in",
+			"success": "Office registered."
+		},
+		"forgot": {
+			"title": "Forgot password",
+			"submit": "Send reset link",
+			"sent": "If {email} is registered, a link to reset the password has been sent.",
+			"back": "Back to sign in"
+		}
+	},
+	"brand": {
+		"name": "Griya Senja",
+		"kind": "REAL ESTATE"
+	},
+	"meta": {
+		"description": "Griya Senja Properti, a family real estate agency in Bintaro since 2014. Houses, apartments, shophouses and land for sale or rent, viewings with an agent, paperwork handled until the keys are handed over."
+	},
+	"lang": {
+		"short": "EN",
+		"switch": "Ganti bahasa ke Indonesia"
+	},
+	"theme": {
+		"toDark": "Switch to dark mode",
+		"toLight": "Switch to light mode"
+	},
+	"a11y": {
+		"skipToContent": "Skip to main content",
+		"toggleSidebar": "Open or close the side menu",
+		"closeMenu": "Close menu",
+		"sidebar": "Side menu",
+		"mainNav": "Main navigation",
+		"breadcrumb": "Breadcrumb",
+		"notifications": "Notifications",
+		"openMenu": "Open site menu",
+		"siteNav": "Site navigation",
+		"photo": "Photo"
+	},
+	"nav": {
+		"dashboard": "Home",
+		"listing": "Property Listings",
+		"prospek": "Prospects and Leads",
+		"survei": "Viewing Schedule",
+		"agen": "Agents and Commission",
+		"transaksi": "Transactions"
+	},
+	"navbar": {
+		"logout": "Sign out"
+	},
+	"shell": {
+		"branch": "Choose branch",
+		"branchPrefix": "Branch",
+		"search": "Search pages",
+		"searchPlaceholder": "Type a page name",
+		"viewSite": "View website",
+		"shift": "morning shift",
+		"quickListing": "Listing",
+		"quickSurvey": "Viewing"
+	},
+	"action": {
+		"save": "Save",
+		"cancel": "Cancel",
+		"close": "Close",
+		"edit": "Edit",
+		"delete": "Delete",
+		"add": "Add",
+		"reset": "Reset",
+		"view": "View"
+	},
+	"confirm": {
+		"title": "Delete this record?",
+		"text": "{name} will be removed from the list. This cannot be undone.",
+		"yes": "Yes, delete"
+	},
+	"toast": {
+		"created": "New record added.",
+		"updated": "Record updated.",
+		"deleted": "Record deleted."
+	},
+	"validation": {
+		"required": "This field is required.",
+		"email": "Enter a valid email address.",
+		"phone": "Enter a valid phone number.",
+		"minPassword": "At least {min} characters.",
+		"positive": "Enter a number greater than zero.",
+		"agree": "Please accept the terms first.",
+		"pin": "The PIN is 6 digits.",
+		"date": "Pick a date and time."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Password",
+		"showPassword": "Show password",
+		"hidePassword": "Hide password",
+		"fullName": "Full name",
+		"phone": "Phone number"
+	},
+	"table": {
+		"search": "Search...",
+		"empty": "No matching records yet.",
+		"showing": "Showing {from}-{to} of {total}",
+		"prev": "Previous page",
+		"next": "Next page",
+		"pagination": "Table pagination",
+		"actions": "Actions",
+		"all": "All"
+	},
+	"status": {
+		"tersedia": "Available",
+		"booking": "Reserved",
+		"terjual": "Sold",
+		"disewa": "Rented",
+		"draft": "Draft",
+		"baru": "New",
+		"survei": "Viewing",
+		"negosiasi": "Negotiating",
+		"closing": "Closing",
+		"dijadwalkan": "Scheduled",
+		"selesai": "Done",
+		"batal": "Cancelled",
+		"tidakHadir": "No show",
+		"berjalan": "In progress",
+		"aktif": "Active",
+		"cuti": "On leave",
+		"cair": "Paid out",
+		"diproses": "Processing",
+		"menunggu": "Pending",
+		"minatTinggi": "Very interested",
+		"menimbang": "Considering",
+		"tidakCocok": "Not a fit",
+		"belum": "None yet"
+	},
+	"type": {
+		"rumah": "House",
+		"apartemen": "Apartment",
+		"ruko": "Shophouse",
+		"tanah": "Land"
+	},
+	"deal": {
+		"jual": "For sale",
+		"sewa": "For rent"
+	},
+	"source": {
+		"whatsapp": "WhatsApp",
+		"instagram": "Instagram",
+		"referral": "Referral",
+		"walkin": "Walk-in",
+		"portal": "Property portal",
+		"pameran": "Expo"
+	},
+	"pay": {
+		"kpr": "Mortgage",
+		"tunai": "Cash",
+		"bertahap": "Cash in stages"
+	},
+	"step": {
+		"booking": "Booking fee",
+		"berkas": "Paperwork",
+		"bank": "Bank process",
+		"ajb": "Deed signing",
+		"baliknama": "Title transfer",
+		"selesai": "Keys handed over"
+	},
+	"unit": {
+		"m2": "sqm",
+		"bulan": "month",
+		"survei": "viewings",
+		"lead": "leads",
+		"unit": "units"
+	},
+	"error": {
+		"notFound": "Page not found",
+		"description": "The address you opened does not exist or has moved.",
+		"home": "Go to the website"
+	},
+	"dash": {
+		"home": {
+			"kpi": {
+				"listing": "Active listings",
+				"leads": "New leads",
+				"survey": "Viewings booked",
+				"commission": "Commission paid"
+			},
+			"agenda": "Today's agenda",
+			"now": "now",
+			"kind": {
+				"rapat": "Meeting",
+				"survei": "Viewing",
+				"telepon": "Call",
+				"ajb": "Signing",
+				"serah": "Handover",
+				"foto": "Photo shoot"
+			},
+			"funnel": "Prospect funnel",
+			"heat": "Viewing hours",
+			"target": "Closing target",
+			"targetLabel": "December closings",
+			"week": "Commission, 7 days",
+			"pay": "Payment method",
+			"sources": "Lead sources",
+			"days": [
+				"Mon",
+				"Tue",
+				"Wed",
+				"Thu",
+				"Fri",
+				"Sat"
+			],
+			"weekDays": [
+				"Wed",
+				"Thu",
+				"Fri",
+				"Sat",
+				"Sun",
+				"Mon",
+				"Tue"
+			]
+		},
+		"listing": {
+			"add": "Add listing",
+			"edit": "Edit listing",
+			"search": "Search title, area, agent",
+			"col": {
+				"title": "Property",
+				"type": "Type",
+				"price": "Price",
+				"size": "Land / built (sqm)",
+				"area": "Area",
+				"status": "Status"
+			},
+			"f": {
+				"deal": "Deal type",
+				"lt": "Land area (sqm)",
+				"lb": "Built area (sqm)",
+				"agent": "Agent"
+			},
+			"s": {
+				"status": "Listing status",
+				"available": "available",
+				"type": "By type",
+				"avg": "Average sale price",
+				"avgSub": "houses and apartments",
+				"stale": "Listed over 60 days",
+				"staleSub": "of {n} available listings"
+			}
+		},
+		"prospek": {
+			"add": "Add prospect",
+			"edit": "Edit prospect",
+			"search": "Search name, area, agent",
+			"board": "Board",
+			"list": "List",
+			"col": {
+				"name": "Prospective buyer",
+				"source": "Source",
+				"interest": "Interest",
+				"budget": "Budget",
+				"stage": "Stage",
+				"last": "Last contact"
+			},
+			"f": {
+				"interest": "Type wanted"
+			},
+			"s": {
+				"stage": "Prospect stages",
+				"open": "still active",
+				"pot": "Negotiation value",
+				"potSub": "negotiating and closing",
+				"cold": "Not contacted",
+				"coldSub": "over 7 days",
+				"src": "Top source"
+			}
+		},
+		"survei": {
+			"add": "Add viewing",
+			"edit": "Edit viewing",
+			"search": "Search customer, property, agent",
+			"col": {
+				"at": "Time",
+				"customer": "Customer",
+				"listing": "Property",
+				"result": "Outcome"
+			},
+			"range": {
+				"today": "Today",
+				"week": "Next 7 days",
+				"past": "Past"
+			},
+			"s": {
+				"today": "Viewings today",
+				"todaySub": "done out of booked",
+				"heat": "Busy hours",
+				"result": "Viewing outcomes",
+				"attend": "Attendance",
+				"attendSub": "{ok} of {total} viewings"
+			}
+		},
+		"agen": {
+			"addAgent": "Add agent",
+			"editAgent": "Edit agent",
+			"addComm": "Log commission",
+			"editComm": "Edit commission",
+			"search": "Search name or code",
+			"tabAgents": "Agents",
+			"tabComm": "Commission",
+			"col": {
+				"id": "Code",
+				"name": "Agent",
+				"branch": "Branch",
+				"listings": "Listings",
+				"closing": "Closings",
+				"commission": "Commission",
+				"deal": "Transaction",
+				"price": "Sale price",
+				"amount": "Commission"
+			},
+			"f": {
+				"rate": "Commission rate"
+			},
+			"s": {
+				"paid": "Commission paid",
+				"paidSub": "last seven weeks",
+				"wait": "Not yet paid",
+				"waitSub": "processing and pending",
+				"top": "Most closings",
+				"active": "Active agents",
+				"activeSub": "{n} on leave"
+			}
+		},
+		"trx": {
+			"add": "Add transaction",
+			"edit": "Edit transaction",
+			"search": "Search buyer, property, code",
+			"fee": "Booking fee",
+			"col": {
+				"buyer": "Buyer",
+				"price": "Price",
+				"pay": "Payment",
+				"step": "Paperwork progress"
+			},
+			"f": {
+				"listing": "Property"
+			},
+			"s": {
+				"run": "Open transactions",
+				"pay": "Payment method",
+				"fee": "Booking fees in",
+				"feeSub": "all transactions",
+				"steps": "Stage positions"
+			}
+		}
+	},
+	"landing": {
+		"site": {
+			"menu": {
+				"listing": "Listings",
+				"fees": "Fees",
+				"agents": "Agents",
+				"reviews": "Reviews",
+				"area": "Areas",
+				"faq": "FAQ"
+			},
+			"cta": "Book a viewing",
+			"ctaShort": "Viewing",
+			"staff": "Staff sign in",
+			"openMenu": "Open menu",
+			"closeMenu": "Close menu",
+			"home": "Back to top"
+		},
+		"hero": {
+			"title": "Find a home in Bintaro, with people who know every lane.",
+			"text": "Griya Senja Properti, a family real estate agency in Bintaro since 2014. We sell and rent houses, apartments, shophouses and land, then handle the paperwork until the keys are in your hand.",
+			"listing": "See listings",
+			"hint": "Scroll to walk around the house",
+			"sceneLabel": "Two-storey tropical house with the porch lamp on, seen from above",
+			"rail": "Stop",
+			"railGo": "Go to stop {n}: {name}"
+		},
+		"stations": [
+			{
+				"tag": "For sale",
+				"name": "Houses",
+				"title": "Family houses, from Rp 780 million",
+				"text": "Quiet clusters in Bintaro, Pondok Aren and Serpong. We check the certificate and the neighbourhood before a listing goes live.",
+				"photo": "foto-03",
+				"alt": "Two-storey house with a fenced porch and a grass lawn",
+				"rows": [
+					[
+						"1-storey house, Pamulang",
+						"Rp 890 m"
+					],
+					[
+						"2-storey house, Pondok Aren",
+						"Rp 2.35 bn"
+					],
+					[
+						"Corner house, Ciputat",
+						"Rp 1.85 bn"
+					]
+				],
+				"link": "See everything for sale",
+				"href": "#listing"
+			},
+			{
+				"tag": "For rent",
+				"name": "Rentals",
+				"title": "To rent, from Rp 3.5 million a month",
+				"text": "Apartments and houses on contracts of a year or more. We know the owners personally, so repairs do not drag on.",
+				"photo": "foto-08",
+				"alt": "Apartment facade with balconies and blue window frames",
+				"rows": [
+					[
+						"Studio near the station",
+						"Rp 4.5 m"
+					],
+					[
+						"2-bedroom apartment",
+						"Rp 9.5 m"
+					],
+					[
+						"Small house, Pamulang",
+						"Rp 3.5 m"
+					]
+				],
+				"link": "See rentals",
+				"href": "#listing"
+			},
+			{
+				"tag": "Paperwork and mortgage",
+				"name": "Paperwork",
+				"title": "Certificates, mortgage, then keys",
+				"text": "We check the certificate, building permit and property tax, help you apply for a mortgage, and sit with you at the notary.",
+				"photo": "foto-06",
+				"alt": "Warm living room with a grey sofa and light wooden floor",
+				"rows": [
+					[
+						"Certificate and tax check",
+						"Rp 1.5 m"
+					],
+					[
+						"Mortgage guidance",
+						"Free"
+					],
+					[
+						"Viewing with an agent",
+						"Free"
+					]
+				],
+				"link": "See our fees",
+				"href": "#biaya"
+			}
+		],
+		"board": {
+			"title": "What we are handling now",
+			"lead": "Prices as of late November 2026. Click a row to see the photo.",
+			"tabs": [
+				{
+					"id": "sale",
+					"label": "For sale",
+					"rows": [
+						{
+							"photo": "foto-03",
+							"name": "2-storey house, Taman Kenanga",
+							"where": "Pondok Aren",
+							"spec": "Land 105, built 128, 4 bedrooms",
+							"price": "Rp 2,350,000,000",
+							"alt": "Two-storey house with a fenced porch and a grass lawn"
+						},
+						{
+							"photo": "foto-09",
+							"name": "Mediterranean-style house, Puri Cempaka",
+							"where": "Bintaro Sektor 9",
+							"spec": "Land 120, built 150, 4 bedrooms",
+							"price": "Rp 3,100,000,000",
+							"alt": "White house with a red tile roof and wooden panel"
+						},
+						{
+							"photo": "foto-02",
+							"name": "Corner house, Permata Jombang",
+							"where": "Ciputat",
+							"spec": "Land 90, built 110, 3 bedrooms",
+							"price": "Rp 1,850,000,000",
+							"alt": "Brick and stone house with a garage and a curved driveway"
+						},
+						{
+							"photo": "foto-01",
+							"name": "House with a pool, Bukit Senja",
+							"where": "Serpong",
+							"spec": "Land 300, built 340, 5 bedrooms",
+							"price": "Rp 5,400,000,000",
+							"alt": "Large white two-storey house with a pool and sun loungers"
+						},
+						{
+							"photo": "foto-06",
+							"name": "Move-in ready house, Griya Asri",
+							"where": "Pamulang",
+							"spec": "Land 72, built 60, 3 bedrooms",
+							"price": "Rp 890,000,000",
+							"alt": "Living room with a grey sofa, a wooden table and a light wooden floor"
+						}
+					]
+				},
+				{
+					"id": "rent",
+					"label": "For rent",
+					"rows": [
+						{
+							"photo": "foto-08",
+							"name": "Studio apartment near the station",
+							"where": "Pondok Ranji",
+							"spec": "Studio 28 sqm, 12-month contract",
+							"price": "Rp 4,500,000 per month",
+							"alt": "Apartment facade with balconies and blue window frames"
+						},
+						{
+							"photo": "foto-05",
+							"name": "2-bedroom apartment with a view",
+							"where": "BSD City",
+							"spec": "62 sqm, 2 bedrooms, 12-month contract",
+							"price": "Rp 9,500,000 per month",
+							"alt": "Bright dining room with large windows facing the sea"
+						},
+						{
+							"photo": "foto-02",
+							"name": "2-storey house near schools",
+							"where": "Bintaro Sektor 9",
+							"spec": "Land 120, built 150, 3 bedrooms",
+							"price": "Rp 7,000,000 per month",
+							"alt": "Brick and stone house with a garage and a curved driveway"
+						},
+						{
+							"photo": "foto-06",
+							"name": "Small house with a garden",
+							"where": "Pamulang",
+							"spec": "Land 72, built 45, 2 bedrooms",
+							"price": "Rp 3,500,000 per month",
+							"alt": "Living room with a grey sofa, a wooden table and a light wooden floor"
+						}
+					]
+				},
+				{
+					"id": "land",
+					"label": "Land and shophouses",
+					"rows": [
+						{
+							"photo": "kavling",
+							"name": "Build-ready plot, Dahlia Residence",
+							"where": "Serpong",
+							"spec": "120 sqm, east facing, freehold",
+							"price": "Rp 1,680,000,000",
+							"alt": "Plot plan with side lengths and compass direction"
+						},
+						{
+							"photo": "kavling",
+							"name": "Flat land near the toll road",
+							"where": "Pamulang",
+							"spec": "300 sqm, 12 m frontage, freehold",
+							"price": "Rp 2,700,000,000",
+							"alt": "Plot plan with side lengths and compass direction"
+						},
+						{
+							"photo": "foto-08",
+							"name": "3-storey shophouse on a main road",
+							"where": "Jl. Ceger Raya",
+							"spec": "Land 84, built 220, parking for 3 cars",
+							"price": "Rp 3,900,000,000",
+							"alt": "Multi-storey building facade with balconies and blue window frames"
+						}
+					]
+				}
+			],
+			"cta": "Book a viewing for this one",
+			"landSize": "Side lengths in metres"
+		},
+		"fees": {
+			"title": "Our fees, written plainly",
+			"lead": "No cost shows up for the first time at the notary's desk. We only charge what is written here.",
+			"rows": [
+				[
+					"Viewing with an agent",
+					"Free"
+				],
+				[
+					"Mortgage guidance and bank simulation",
+					"Free"
+				],
+				[
+					"Photos and video for exclusive listings",
+					"Free"
+				],
+				[
+					"Sales commission, paid by the seller",
+					"2% of the sale price"
+				],
+				[
+					"Rental service, each side",
+					"5% of the contract value"
+				],
+				[
+					"Certificate, permit and tax check",
+					"Rp 1,500,000"
+				]
+			],
+			"note": "Notary fees, taxes and transfer duty follow the official rates. We add nothing on top.",
+			"folder": {
+				"title": "The paperwork folder we prepare",
+				"caption": "The four documents that most often hold up a sale. We check them before you pay a down payment.",
+				"tags": [
+					"SHM",
+					"PBG",
+					"PBB",
+					"AJB"
+				],
+				"label": "A paperwork folder with four tabs: SHM, PBG, PBB and AJB"
+			}
+		},
+		"agents": {
+			"title": "Agents who live in the area",
+			"lead": "Ask them about floods, phone signal, rush hour and the neighbours. The answers are not in the brochure.",
+			"items": [
+				{
+					"name": "Rina Kusuma",
+					"role": "Office head, Bintaro Sektor 9",
+					"note": "Has lived in Sektor 9 since 2009. Knows which lanes flood in heavy rain."
+				},
+				{
+					"name": "Dimas Prakoso",
+					"role": "Agent, Pondok Aren",
+					"note": "Used to build family homes. He checks the roof and drains before you ask."
+				},
+				{
+					"name": "Bayu Santoso",
+					"role": "Agent, Ciputat and Pamulang",
+					"note": "Fastest to reply. Specialises in first homes with a mortgage."
+				},
+				{
+					"name": "Maya Lestari",
+					"role": "Agent, Pondok Indah",
+					"note": "Handles large houses and long-term rentals for expat families."
+				}
+			],
+			"chat": "Chat with {name}",
+			"avatar": "Illustrated portrait of {name}"
+		},
+		"voice": {
+			"title": "From people who have moved in",
+			"prev": "Previous review",
+			"next": "Next review",
+			"count": "Review {n} of {total}",
+			"items": [
+				{
+					"quote": "We viewed five times and Mr Dimas never pushed us. When we found the right house, he told us to check the drains first. There really was something to fix, and the seller paid for it.",
+					"name": "Wulan and Hendra",
+					"meta": "Bought a house in Pondok Aren, March 2026"
+				},
+				{
+					"quote": "My mortgage was rejected once. Mbak Rina phoned the bank and rebuilt my salary documents. Two weeks later we signed. I paid nothing for that help.",
+					"name": "Teguh Permana",
+					"meta": "First home in Pamulang, July 2026"
+				},
+				{
+					"quote": "Our rental contract was read out slowly, clause by clause. When the AC broke in month two, the owner fixed it straight away because Bu Maya handled it.",
+					"name": "Anisa Rahmawati",
+					"meta": "Renting in BSD City since January 2026"
+				},
+				{
+					"quote": "Our parents' house sold in nine weeks. The listing photos were good, but what mattered most is that the buyers who came were serious.",
+					"name": "The Siregar family",
+					"meta": "Sold a house in Bintaro Sektor 9, September 2026"
+				}
+			],
+			"photoAlt": "White house with a red tile roof and a wide lawn"
+		},
+		"gallery": {
+			"title": "Homes that are lived in now",
+			"items": [
+				{
+					"photo": "foto-01",
+					"cap": "House with a pool, Serpong. Sold October 2026.",
+					"alt": "Large white two-storey house with a pool and sun loungers"
+				},
+				{
+					"photo": "foto-05",
+					"cap": "2-bedroom apartment, BSD City. Rented since January.",
+					"alt": "Bright dining room with large windows facing the sea"
+				},
+				{
+					"photo": "foto-06",
+					"cap": "Move-in ready house, Pamulang. Keys handed over in July.",
+					"alt": "Living room with a grey sofa, a wooden table and a light wooden floor"
+				},
+				{
+					"photo": "foto-02",
+					"cap": "Corner house, Ciputat. Sold in nine weeks.",
+					"alt": "Brick and stone house with a garage and a curved driveway"
+				}
+			]
+		},
+		"area": {
+			"title": "The areas we know by heart",
+			"lead": "We only sell where we can be within half an hour.",
+			"from": "houses from",
+			"mapLabel": "Simple map of Bintaro and surroundings with six area pins, a toll road and a rail line",
+			"items": [
+				[
+					"Bintaro Sektor 9",
+					"Rp 2.1 bn"
+				],
+				[
+					"Pondok Aren",
+					"Rp 1.2 bn"
+				],
+				[
+					"Ciputat",
+					"Rp 850 m"
+				],
+				[
+					"Pamulang",
+					"Rp 780 m"
+				],
+				[
+					"Serpong",
+					"Rp 1.5 bn"
+				],
+				[
+					"BSD City",
+					"Rp 2.5 bn"
+				]
+			],
+			"rail": "Rail line",
+			"toll": "Toll road"
+		},
+		"visit": {
+			"title": "Book a viewing, free",
+			"lead": "Pick a day and a time. Our agent meets you at the property, not at the office.",
+			"name": "Your name",
+			"phone": "Phone number",
+			"interest": "What you are looking for",
+			"date": "Date",
+			"slot": "Time",
+			"note": "Notes (optional)",
+			"notePh": "For example: budget Rp 2 bn, near a school",
+			"interests": {
+				"rumah": "House",
+				"apartemen": "Apartment",
+				"ruko": "Shophouse",
+				"tanah": "Land",
+				"belum": "Not sure yet"
+			},
+			"slots": [
+				"09.00",
+				"10.30",
+				"13.00",
+				"15.00",
+				"16.30"
+			],
+			"submit": "Send viewing request",
+			"demo": "This is a demo: nothing is sent. On your site, this button connects to the office.",
+			"success": "Viewing request received. Our agent will contact you today.",
+			"office": "Bintaro office",
+			"address": "Jl. Jombang Raya No. 18, Bintaro Sektor 9, South Tangerang",
+			"hours": "Opening hours",
+			"hoursText": [
+				"Monday to Saturday, 09.00 to 18.00",
+				"Sunday by appointment"
+			],
+			"tel": "Phone",
+			"telText": "0812-5521-0318",
+			"wa": "Chat on WhatsApp",
+			"waTitle": "WhatsApp chat (demo)",
+			"waText": "On your site, this button opens WhatsApp to the office number. In this demo no message is sent.",
+			"waClose": "Got it",
+			"fluid": "Colour trail follows your cursor"
+		},
+		"faq": {
+			"title": "What people usually ask",
+			"items": [
+				{
+					"q": "How much down payment should I prepare?",
+					"a": "For a house with a mortgage, usually 10 to 20 percent of the price, plus notary fees, taxes and bank provision of about 5 to 7 percent. We work it all out upfront so there are no surprises."
+				},
+				{
+					"q": "Is there a charge for viewings?",
+					"a": "No. Viewings are always free, including the second and third. The agent meets you at the property on the day and time you choose."
+				},
+				{
+					"q": "What if my mortgage is rejected?",
+					"a": "We help find out why and apply to another bank if needed. If it still does not go through, your booking fee is refunded in full as agreed."
+				},
+				{
+					"q": "Is the house certificate safe?",
+					"a": "Before listing, we check that the certificate is genuine, whether there is a dispute, the building permit and any unpaid property tax. You can read the results before paying a booking fee."
+				},
+				{
+					"q": "Can I rent without a deposit?",
+					"a": "The deposit is usually two months of rent and is returned when the contract ends, with deductions only for damage recorded in the initial handover report."
+				},
+				{
+					"q": "Can I sell my house through Griya Senja?",
+					"a": "Yes. Our agent visits to estimate the price, photographs the house, then publishes the listing. Commission is paid only after the house is sold."
+				}
+			]
+		},
+		"footer": {
+			"tag": "Find a home in Bintaro, with people who know every lane.",
+			"visit": "Visit us",
+			"contact": "Contact",
+			"social": "Social media",
+			"socials": [
+				"Instagram: @griyasenja.id",
+				"Facebook: Griya Senja Properti",
+				"YouTube: Griya Senja Tour"
+			],
+			"email": "halo@griyasenja.id",
+			"legal": "Griya Senja Properti. Registered property brokerage. Open since 2014.",
+			"credit": "Template by SumberDev"
+		}
+	}
+}

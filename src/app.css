@@ -1,0 +1,266 @@
+/*
+ * Token desain. SATU-SATUNYA tempat mengganti warna & font template.
+ * Gaya "Pasir Gurun": primer terakota pasir, aksen hijau sage, netral krem hangat.
+ */
+@import 'tailwindcss';
+@import '@fontsource-variable/work-sans';
+
+/* Young Serif: hanya woff2 (subset latin + latin-ext). */
+@font-face {
+	font-family: 'Young Serif';
+	font-style: normal;
+	font-display: swap;
+	font-weight: 400;
+	src: url('@fontsource/young-serif/files/young-serif-latin-ext-400-normal.woff2') format('woff2');
+	unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+	font-family: 'Young Serif';
+	font-style: normal;
+	font-display: swap;
+	font-weight: 400;
+	src: url('@fontsource/young-serif/files/young-serif-latin-400-normal.woff2') format('woff2');
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+/* Aktif saat sidebar desktop diciutkan (atribut dipasang di <html> oleh theme-init.js & store ui). Pakai bersama lg: */
+@custom-variant sidebar-collapsed (&:where([data-sidebar='collapsed'] *));
+
+@theme {
+	--font-sans: 'Work Sans Variable', ui-sans-serif, system-ui, sans-serif;
+	--font-display: 'Young Serif', ui-serif, Georgia, serif;
+
+	/* Primer: terakota pasir */
+	--color-primary-50: oklch(0.975 0.02 80);
+	--color-primary-100: oklch(0.94 0.04 78);
+	--color-primary-200: oklch(0.89 0.07 72);
+	--color-primary-300: oklch(0.82 0.1 66);
+	--color-primary-400: oklch(0.74 0.115 62);
+	--color-primary-500: oklch(0.66 0.12 60);
+	--color-primary-600: oklch(0.58 0.12 56);
+	--color-primary-700: oklch(0.5 0.11 52);
+	--color-primary-800: oklch(0.42 0.09 50);
+	--color-primary-900: oklch(0.35 0.07 48);
+	--color-primary-950: oklch(0.25 0.05 45);
+
+	/* Aksen: hijau sage */
+	--color-accent-50: oklch(0.97 0.015 160);
+	--color-accent-100: oklch(0.94 0.03 160);
+	--color-accent-200: oklch(0.88 0.05 160);
+	--color-accent-300: oklch(0.8 0.07 160);
+	--color-accent-400: oklch(0.7 0.085 160);
+	--color-accent-500: oklch(0.6 0.09 160);
+	--color-accent-600: oklch(0.52 0.09 160);
+	--color-accent-700: oklch(0.45 0.08 160);
+	--color-accent-800: oklch(0.38 0.065 160);
+	--color-accent-900: oklch(0.31 0.05 160);
+	--color-accent-950: oklch(0.22 0.04 160);
+
+	--radius-card: 1.5rem;
+	--shadow-card: 0 1px 0 oklch(1 0 0 / 0.6) inset, 0 10px 28px -16px oklch(0.4 0.06 55 / 0.28);
+}
+
+/* Warna semantik: berubah otomatis di mode gelap. */
+:root {
+	--page: oklch(0.965 0.02 82);
+	--surface: oklch(0.99 0.008 85);
+	--surface-2: oklch(0.94 0.024 80);
+	--line: oklch(0.87 0.03 76);
+	--fg: oklch(0.25 0.03 55);
+	--muted: oklch(0.47 0.03 60);
+	--primary: var(--color-primary-700);
+	--primary-fg: oklch(1 0 0);
+	--primary-soft: var(--color-primary-100);
+	--primary-soft-fg: var(--color-primary-900);
+	--accent: var(--color-accent-600);
+	--accent-fg: oklch(1 0 0);
+	--accent-soft: var(--color-accent-100);
+	--accent-soft-fg: var(--color-accent-900);
+	--ring: var(--color-primary-500);
+	--sand: oklch(0.88 0.06 80);
+	--sand-deep: oklch(0.8 0.08 72);
+	--clay: oklch(0.45 0.08 45);
+	--ok: oklch(0.42 0.09 155);
+	--ok-soft: oklch(0.93 0.04 155);
+	--warn: oklch(0.45 0.09 80);
+	--warn-soft: oklch(0.92 0.07 88);
+	--bad: oklch(0.45 0.14 28);
+	--bad-soft: oklch(0.93 0.04 28);
+	--info: oklch(0.42 0.07 185);
+	--info-soft: oklch(0.93 0.03 185);
+	--c1: oklch(0.58 0.12 56);
+	--c2: oklch(0.52 0.09 160);
+	--c3: oklch(0.8 0.08 78);
+	--c4: oklch(0.42 0.06 45);
+	--c5: oklch(0.7 0.03 100);
+	--hero-a: oklch(0.93 0.05 85);
+	--hero-b: oklch(0.86 0.08 70);
+}
+
+.dark {
+	--page: oklch(0.19 0.015 55);
+	--surface: oklch(0.235 0.018 55);
+	--surface-2: oklch(0.275 0.02 55);
+	--line: oklch(0.34 0.022 55);
+	--fg: oklch(0.95 0.015 85);
+	--muted: oklch(0.73 0.03 75);
+	--primary: var(--color-primary-400);
+	--primary-fg: oklch(0.2 0.03 50);
+	--primary-soft: oklch(0.32 0.05 55);
+	--primary-soft-fg: var(--color-primary-200);
+	--accent: var(--color-accent-400);
+	--accent-fg: oklch(0.2 0.04 160);
+	--accent-soft: oklch(0.3 0.04 160);
+	--accent-soft-fg: var(--color-accent-200);
+	--ring: var(--color-primary-400);
+	--sand: oklch(0.38 0.04 70);
+	--sand-deep: oklch(0.46 0.06 68);
+	--clay: oklch(0.74 0.09 55);
+	--ok: oklch(0.8 0.09 155);
+	--ok-soft: oklch(0.3 0.05 155);
+	--warn: oklch(0.84 0.1 85);
+	--warn-soft: oklch(0.33 0.06 85);
+	--bad: oklch(0.78 0.11 28);
+	--bad-soft: oklch(0.32 0.07 28);
+	--info: oklch(0.82 0.07 185);
+	--info-soft: oklch(0.3 0.04 185);
+	--c1: oklch(0.74 0.115 62);
+	--c2: oklch(0.72 0.09 160);
+	--c3: oklch(0.5 0.06 75);
+	--c4: oklch(0.86 0.06 80);
+	--c5: oklch(0.58 0.03 90);
+	--hero-a: oklch(0.24 0.03 50);
+	--hero-b: oklch(0.15 0.025 40);
+}
+
+@theme inline {
+	--color-page: var(--page);
+	--color-surface: var(--surface);
+	--color-surface-2: var(--surface-2);
+	--color-line: var(--line);
+	--color-fg: var(--fg);
+	--color-muted: var(--muted);
+	--color-primary: var(--primary);
+	--color-primary-fg: var(--primary-fg);
+	--color-primary-soft: var(--primary-soft);
+	--color-primary-soft-fg: var(--primary-soft-fg);
+	--color-accent: var(--accent);
+	--color-accent-fg: var(--accent-fg);
+	--color-accent-soft: var(--accent-soft);
+	--color-accent-soft-fg: var(--accent-soft-fg);
+	--color-ring: var(--ring);
+	--color-sand: var(--sand);
+	--color-sand-deep: var(--sand-deep);
+	--color-clay: var(--clay);
+	--color-ok: var(--ok);
+	--color-ok-soft: var(--ok-soft);
+	--color-warn: var(--warn);
+	--color-warn-soft: var(--warn-soft);
+	--color-bad: var(--bad);
+	--color-bad-soft: var(--bad-soft);
+	--color-info: var(--info);
+	--color-info-soft: var(--info-soft);
+}
+
+@layer base {
+	html {
+		-webkit-text-size-adjust: 100%;
+		text-rendering: optimizeLegibility;
+		scroll-padding-top: 5rem;
+	}
+	body {
+		@apply bg-page font-sans text-fg antialiased;
+	}
+	h1,
+	h2,
+	h3 {
+		font-family: var(--font-display);
+		font-weight: 400;
+		letter-spacing: -0.01em;
+		font-variant-numeric: lining-nums;
+	}
+	:focus-visible {
+		outline: 2px solid var(--ring);
+		outline-offset: 2px;
+	}
+	::selection {
+		background: var(--color-primary-200);
+		color: var(--color-primary-950);
+	}
+	[hidden] {
+		display: none !important;
+	}
+}
+
+html[data-i18n-pending] body {
+	visibility: hidden;
+	animation: sd-reveal 0s linear 1.2s forwards;
+}
+@keyframes sd-reveal {
+	to {
+		visibility: visible;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}
+
+.sd-toast-in {
+	animation: sd-toast-in 200ms ease-out;
+}
+@keyframes sd-toast-in {
+	from {
+		opacity: 0;
+		transform: translateY(16px);
+	}
+}
+
+/* Foto: mode gelap meredup halus supaya halaman tetap terasa berganti tema. */
+.sd-photo {
+	transition: filter 0.3s;
+}
+.dark .sd-photo {
+	filter: brightness(0.74) saturate(0.88) sepia(0.12);
+}
+
+/* Latar hero imersif: langit pasir (terang) / senja (gelap). */
+.sd-sky {
+	background: linear-gradient(180deg, var(--hero-a) 0%, var(--hero-b) 100%);
+}
+
+/* Titik-titik penuntun pada daftar harga ala papan menu. */
+.sd-leader {
+	flex: 1 1 auto;
+	min-width: 1rem;
+	border-bottom: 2px dotted color-mix(in oklab, var(--muted) 55%, transparent);
+	transform: translateY(-0.3em);
+}
+
+/* Panel stasiun pada adegan imersif. */
+.sd-station {
+	opacity: 0;
+	visibility: hidden;
+	transform: translateY(14px);
+	transition: opacity 0.45s ease, transform 0.45s ease, visibility 0s linear 0.45s;
+}
+.sd-station[data-active='true'] {
+	opacity: 1;
+	visibility: visible;
+	transform: none;
+	transition: opacity 0.45s ease 0.1s, transform 0.45s ease 0.1s, visibility 0s;
+}
+
+/* Sedikit tekstur butiran pasir pada kartu besar. */
+.sd-grain {
+	background-image: radial-gradient(color-mix(in oklab, var(--clay) 14%, transparent) 1px, transparent 1.2px);
+	background-size: 7px 7px;
+}

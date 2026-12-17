@@ -1,0 +1,867 @@
+{
+	"auth": {
+		"back": "Kembali ke website",
+		"demoNote": "Halaman demo: tidak ada data yang dikirim ke server.",
+		"roles": {
+			"owner": {
+				"name": "Pemilik",
+				"desc": "Seluruh listing, komisi, dan transaksi"
+			},
+			"agent": {
+				"name": "Agen",
+				"desc": "Prospek dan jadwal survei saya"
+			},
+			"admin": {
+				"name": "Admin kantor",
+				"desc": "Berkas, booking fee, dan jadwal"
+			}
+		},
+		"login": {
+			"title": "Masuk panel Griya Senja",
+			"pick": "Masuk sebagai siapa?",
+			"pin": "PIN 6 angka",
+			"clear": "Hapus semua angka",
+			"back": "Hapus",
+			"forgot": "Lupa kata sandi?",
+			"submit": "Masuk",
+			"changeRole": "Ganti peran",
+			"noAccount": "Kantor baru?",
+			"register": "Daftarkan kantor",
+			"success": "Berhasil masuk. Selamat bekerja!"
+		},
+		"register": {
+			"title": "Daftarkan kantor",
+			"progress": "Langkah pendaftaran",
+			"steps": {
+				"office": "Kantor",
+				"owner": "Pemilik",
+				"confirm": "Konfirmasi"
+			},
+			"office": "Nama kantor",
+			"city": "Kota",
+			"size": "Jumlah agen",
+			"sizeOpt": "{n} agen",
+			"passwordHint": "Minimal 8 karakter.",
+			"agree": "Saya menyetujui syarat layanan dan kebijakan privasi.",
+			"next": "Lanjut",
+			"prev": "Kembali",
+			"submit": "Buat panel kantor",
+			"haveAccount": "Sudah punya akun?",
+			"login": "Masuk",
+			"success": "Kantor berhasil didaftarkan."
+		},
+		"forgot": {
+			"title": "Lupa kata sandi",
+			"submit": "Kirim tautan atur ulang",
+			"sent": "Jika {email} terdaftar, tautan untuk mengatur ulang kata sandi sudah dikirim.",
+			"back": "Kembali ke halaman masuk"
+		}
+	},
+	"brand": {
+		"name": "Griya Senja",
+		"kind": "PROPERTI"
+	},
+	"meta": {
+		"description": "Griya Senja Properti, agen properti keluarga di Bintaro sejak 2014. Rumah, apartemen, ruko, dan tanah dijual atau disewakan, survei didampingi agen, berkas diurus sampai kunci diserahkan."
+	},
+	"lang": {
+		"short": "ID",
+		"switch": "Ganti bahasa ke English"
+	},
+	"theme": {
+		"toDark": "Aktifkan mode gelap",
+		"toLight": "Aktifkan mode terang"
+	},
+	"a11y": {
+		"skipToContent": "Lewati ke konten utama",
+		"toggleSidebar": "Buka atau tutup menu samping",
+		"closeMenu": "Tutup menu",
+		"sidebar": "Menu samping",
+		"mainNav": "Navigasi utama",
+		"breadcrumb": "Jejak halaman",
+		"notifications": "Notifikasi",
+		"openMenu": "Buka menu situs",
+		"siteNav": "Navigasi situs",
+		"photo": "Foto"
+	},
+	"nav": {
+		"dashboard": "Beranda",
+		"listing": "Listing Properti",
+		"prospek": "Prospek dan Leads",
+		"survei": "Jadwal Survei",
+		"agen": "Agen dan Komisi",
+		"transaksi": "Transaksi"
+	},
+	"navbar": {
+		"logout": "Keluar"
+	},
+	"shell": {
+		"branch": "Pilih cabang",
+		"branchPrefix": "Cabang",
+		"search": "Cari halaman",
+		"searchPlaceholder": "Ketik nama halaman",
+		"viewSite": "Lihat website",
+		"shift": "shift pagi",
+		"quickListing": "Listing",
+		"quickSurvey": "Survei"
+	},
+	"action": {
+		"save": "Simpan",
+		"cancel": "Batal",
+		"close": "Tutup",
+		"edit": "Ubah",
+		"delete": "Hapus",
+		"add": "Tambah",
+		"reset": "Atur ulang",
+		"view": "Lihat"
+	},
+	"confirm": {
+		"title": "Hapus data ini?",
+		"text": "{name} akan dihapus dari daftar. Tindakan ini tidak bisa dibatalkan.",
+		"yes": "Ya, hapus"
+	},
+	"toast": {
+		"created": "Data baru berhasil ditambahkan.",
+		"updated": "Data berhasil diperbarui.",
+		"deleted": "Data berhasil dihapus."
+	},
+	"validation": {
+		"required": "Wajib diisi.",
+		"email": "Masukkan alamat email yang valid.",
+		"phone": "Masukkan nomor telepon yang valid.",
+		"minPassword": "Minimal {min} karakter.",
+		"positive": "Masukkan angka lebih dari nol.",
+		"agree": "Anda perlu menyetujui syarat dan ketentuan.",
+		"pin": "PIN terdiri dari 6 angka.",
+		"date": "Pilih tanggal dan jam."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Kata sandi",
+		"showPassword": "Tampilkan kata sandi",
+		"hidePassword": "Sembunyikan kata sandi",
+		"fullName": "Nama lengkap",
+		"phone": "Nomor telepon"
+	},
+	"table": {
+		"search": "Cari...",
+		"empty": "Belum ada data yang cocok.",
+		"showing": "Menampilkan {from}-{to} dari {total}",
+		"prev": "Halaman sebelumnya",
+		"next": "Halaman berikutnya",
+		"pagination": "Navigasi halaman tabel",
+		"actions": "Aksi",
+		"all": "Semua"
+	},
+	"status": {
+		"tersedia": "Tersedia",
+		"booking": "Booking",
+		"terjual": "Terjual",
+		"disewa": "Disewa",
+		"draft": "Draf",
+		"baru": "Baru",
+		"survei": "Survei",
+		"negosiasi": "Negosiasi",
+		"closing": "Closing",
+		"dijadwalkan": "Dijadwalkan",
+		"selesai": "Selesai",
+		"batal": "Batal",
+		"tidakHadir": "Tidak hadir",
+		"berjalan": "Berjalan",
+		"aktif": "Aktif",
+		"cuti": "Cuti",
+		"cair": "Cair",
+		"diproses": "Diproses",
+		"menunggu": "Menunggu",
+		"minatTinggi": "Minat tinggi",
+		"menimbang": "Menimbang",
+		"tidakCocok": "Tidak cocok",
+		"belum": "Belum ada"
+	},
+	"type": {
+		"rumah": "Rumah",
+		"apartemen": "Apartemen",
+		"ruko": "Ruko",
+		"tanah": "Tanah"
+	},
+	"deal": {
+		"jual": "Dijual",
+		"sewa": "Disewa"
+	},
+	"source": {
+		"whatsapp": "WhatsApp",
+		"instagram": "Instagram",
+		"referral": "Rujukan",
+		"walkin": "Datang langsung",
+		"portal": "Portal properti",
+		"pameran": "Pameran"
+	},
+	"pay": {
+		"kpr": "KPR",
+		"tunai": "Tunai",
+		"bertahap": "Tunai bertahap"
+	},
+	"step": {
+		"booking": "Booking fee",
+		"berkas": "Pemberkasan",
+		"bank": "Proses bank",
+		"ajb": "Tanda tangan AJB",
+		"baliknama": "Balik nama",
+		"selesai": "Kunci diserahkan"
+	},
+	"unit": {
+		"m2": "m2",
+		"bulan": "bulan",
+		"survei": "survei",
+		"lead": "lead",
+		"unit": "unit"
+	},
+	"error": {
+		"notFound": "Halaman tidak ditemukan",
+		"description": "Alamat yang Anda buka tidak ada atau sudah dipindahkan.",
+		"home": "Ke website"
+	},
+	"dash": {
+		"home": {
+			"kpi": {
+				"listing": "Listing aktif",
+				"leads": "Lead baru",
+				"survey": "Survei terjadwal",
+				"commission": "Komisi cair"
+			},
+			"agenda": "Agenda hari ini",
+			"now": "sekarang",
+			"kind": {
+				"rapat": "Rapat",
+				"survei": "Survei",
+				"telepon": "Telepon",
+				"ajb": "Akad dan AJB",
+				"serah": "Serah terima",
+				"foto": "Pemotretan"
+			},
+			"funnel": "Corong prospek",
+			"heat": "Jam survei",
+			"target": "Target closing",
+			"targetLabel": "closing Desember",
+			"week": "Komisi 7 hari",
+			"pay": "Cara bayar",
+			"sources": "Sumber lead",
+			"days": [
+				"Sen",
+				"Sel",
+				"Rab",
+				"Kam",
+				"Jum",
+				"Sab"
+			],
+			"weekDays": [
+				"Rab",
+				"Kam",
+				"Jum",
+				"Sab",
+				"Min",
+				"Sen",
+				"Sel"
+			]
+		},
+		"listing": {
+			"add": "Tambah listing",
+			"edit": "Ubah listing",
+			"search": "Cari judul, kawasan, agen",
+			"col": {
+				"title": "Properti",
+				"type": "Tipe",
+				"price": "Harga",
+				"size": "LT / LB (m2)",
+				"area": "Kawasan",
+				"status": "Status"
+			},
+			"f": {
+				"deal": "Jenis",
+				"lt": "Luas tanah (m2)",
+				"lb": "Luas bangunan (m2)",
+				"agent": "Agen"
+			},
+			"s": {
+				"status": "Status listing",
+				"available": "tersedia",
+				"type": "Menurut tipe",
+				"avg": "Harga jual rata-rata",
+				"avgSub": "rumah dan apartemen",
+				"stale": "Tayang lebih dari 60 hari",
+				"staleSub": "dari {n} listing tersedia"
+			}
+		},
+		"prospek": {
+			"add": "Tambah prospek",
+			"edit": "Ubah prospek",
+			"search": "Cari nama, kawasan, agen",
+			"board": "Papan",
+			"list": "Daftar",
+			"col": {
+				"name": "Calon pembeli",
+				"source": "Sumber",
+				"interest": "Minat",
+				"budget": "Budget",
+				"stage": "Tahap",
+				"last": "Kontak terakhir"
+			},
+			"f": {
+				"interest": "Tipe yang dicari"
+			},
+			"s": {
+				"stage": "Tahap prospek",
+				"open": "masih berjalan",
+				"pot": "Nilai negosiasi",
+				"potSub": "tahap negosiasi dan closing",
+				"cold": "Belum dihubungi",
+				"coldSub": "lebih dari 7 hari",
+				"src": "Sumber teratas"
+			}
+		},
+		"survei": {
+			"add": "Tambah jadwal",
+			"edit": "Ubah jadwal",
+			"search": "Cari pelanggan, properti, agen",
+			"col": {
+				"at": "Waktu",
+				"customer": "Pelanggan",
+				"listing": "Properti",
+				"result": "Hasil"
+			},
+			"range": {
+				"today": "Hari ini",
+				"week": "7 hari ke depan",
+				"past": "Sudah lewat"
+			},
+			"s": {
+				"today": "Survei hari ini",
+				"todaySub": "selesai dari terjadwal",
+				"heat": "Jam ramai",
+				"result": "Hasil kunjungan",
+				"attend": "Kehadiran",
+				"attendSub": "{ok} dari {total} kunjungan"
+			}
+		},
+		"agen": {
+			"addAgent": "Tambah agen",
+			"editAgent": "Ubah agen",
+			"addComm": "Catat komisi",
+			"editComm": "Ubah komisi",
+			"search": "Cari nama atau kode",
+			"tabAgents": "Agen",
+			"tabComm": "Komisi",
+			"col": {
+				"id": "Kode",
+				"name": "Agen",
+				"branch": "Cabang",
+				"listings": "Listing",
+				"closing": "Closing",
+				"commission": "Komisi",
+				"deal": "Transaksi",
+				"price": "Harga jual",
+				"amount": "Komisi"
+			},
+			"f": {
+				"rate": "Tarif komisi"
+			},
+			"s": {
+				"paid": "Komisi cair",
+				"paidSub": "tujuh minggu terakhir",
+				"wait": "Belum cair",
+				"waitSub": "diproses dan menunggu",
+				"top": "Closing terbanyak",
+				"active": "Agen aktif",
+				"activeSub": "{n} sedang cuti"
+			}
+		},
+		"trx": {
+			"add": "Tambah transaksi",
+			"edit": "Ubah transaksi",
+			"search": "Cari pembeli, properti, kode",
+			"fee": "Booking fee",
+			"col": {
+				"buyer": "Pembeli",
+				"price": "Harga",
+				"pay": "Cara bayar",
+				"step": "Progres berkas"
+			},
+			"f": {
+				"listing": "Properti"
+			},
+			"s": {
+				"run": "Transaksi berjalan",
+				"pay": "Cara bayar",
+				"fee": "Booking fee masuk",
+				"feeSub": "seluruh transaksi",
+				"steps": "Posisi tahap"
+			}
+		}
+	},
+	"landing": {
+		"site": {
+			"menu": {
+				"listing": "Listing",
+				"fees": "Biaya",
+				"agents": "Agen",
+				"reviews": "Ulasan",
+				"area": "Wilayah",
+				"faq": "Tanya jawab"
+			},
+			"cta": "Jadwalkan survei",
+			"ctaShort": "Survei",
+			"staff": "Masuk staf",
+			"openMenu": "Buka menu",
+			"closeMenu": "Tutup menu",
+			"home": "Ke atas halaman"
+		},
+		"hero": {
+			"title": "Cari rumah di Bintaro, ditemani yang tahu gangnya.",
+			"text": "Griya Senja Properti, agen properti keluarga di Bintaro sejak 2014. Kami menjual dan menyewakan rumah, apartemen, ruko, dan tanah, lalu mengurus berkasnya sampai kunci ada di tangan Anda.",
+			"listing": "Lihat listing",
+			"hint": "Gulir untuk keliling rumah",
+			"sceneLabel": "Rumah dua lantai bergaya tropis dengan lampu teras menyala, tampak dari atas",
+			"rail": "Stasiun",
+			"railGo": "Ke stasiun {n}: {name}"
+		},
+		"stations": [
+			{
+				"tag": "Dijual",
+				"name": "Rumah",
+				"title": "Rumah tapak, mulai Rp 780 juta",
+				"text": "Cluster tenang di Bintaro, Pondok Aren, dan Serpong. Sertifikat dan lingkungan sudah kami cek sebelum listing tayang.",
+				"photo": "foto-03",
+				"alt": "Rumah dua lantai dengan teras berpagar dan halaman rumput",
+				"rows": [
+					[
+						"Rumah 1 lantai, Pamulang",
+						"Rp 890 jt"
+					],
+					[
+						"Rumah 2 lantai, Pondok Aren",
+						"Rp 2,35 M"
+					],
+					[
+						"Rumah hook, Ciputat",
+						"Rp 1,85 M"
+					]
+				],
+				"link": "Lihat semua yang dijual",
+				"href": "#listing"
+			},
+			{
+				"tag": "Disewa",
+				"name": "Sewa",
+				"title": "Disewa, mulai Rp 3,5 juta per bulan",
+				"text": "Apartemen dan rumah untuk kontrak setahun atau lebih. Pemilik kami kenal satu per satu, jadi urusan perbaikan tidak berbelit.",
+				"photo": "foto-08",
+				"alt": "Fasad apartemen dengan balkon dan jendela berbingkai biru",
+				"rows": [
+					[
+						"Studio dekat stasiun",
+						"Rp 4,5 jt"
+					],
+					[
+						"Apartemen 2 kamar",
+						"Rp 9,5 jt"
+					],
+					[
+						"Rumah mungil, Pamulang",
+						"Rp 3,5 jt"
+					]
+				],
+				"link": "Lihat yang disewa",
+				"href": "#listing"
+			},
+			{
+				"tag": "Berkas dan KPR",
+				"name": "Berkas",
+				"title": "Sertifikat, KPR, sampai kunci",
+				"text": "Kami cek sertifikat, PBG, dan PBB, bantu ajukan KPR, lalu temani Anda tanda tangan akta di notaris.",
+				"photo": "foto-06",
+				"alt": "Ruang tamu hangat dengan sofa abu-abu dan lantai kayu terang",
+				"rows": [
+					[
+						"Cek sertifikat dan PBB",
+						"Rp 1,5 jt"
+					],
+					[
+						"Pendampingan KPR",
+						"Gratis"
+					],
+					[
+						"Survei didampingi agen",
+						"Gratis"
+					]
+				],
+				"link": "Lihat biaya jasa",
+				"href": "#biaya"
+			}
+		],
+		"board": {
+			"title": "Yang sedang kami pegang",
+			"lead": "Harga per akhir November 2026. Klik satu baris untuk melihat fotonya.",
+			"tabs": [
+				{
+					"id": "sale",
+					"label": "Dijual",
+					"rows": [
+						{
+							"photo": "foto-03",
+							"name": "Rumah 2 lantai, Taman Kenanga",
+							"where": "Pondok Aren",
+							"spec": "LT 105, LB 128, 4 kamar tidur",
+							"price": "Rp 2.350.000.000",
+							"alt": "Rumah dua lantai dengan teras berpagar dan halaman rumput"
+						},
+						{
+							"photo": "foto-09",
+							"name": "Rumah gaya Mediterania, Puri Cempaka",
+							"where": "Bintaro Sektor 9",
+							"spec": "LT 120, LB 150, 4 kamar tidur",
+							"price": "Rp 3.100.000.000",
+							"alt": "Rumah putih dengan atap genteng merah dan panel kayu"
+						},
+						{
+							"photo": "foto-02",
+							"name": "Rumah hook, Permata Jombang",
+							"where": "Ciputat",
+							"spec": "LT 90, LB 110, 3 kamar tidur",
+							"price": "Rp 1.850.000.000",
+							"alt": "Rumah bata dan batu dengan garasi dan halaman melingkar"
+						},
+						{
+							"photo": "foto-01",
+							"name": "Rumah berkolam renang, Bukit Senja",
+							"where": "Serpong",
+							"spec": "LT 300, LB 340, 5 kamar tidur",
+							"price": "Rp 5.400.000.000",
+							"alt": "Rumah putih besar dua lantai dengan kolam renang dan kursi berjemur"
+						},
+						{
+							"photo": "foto-06",
+							"name": "Rumah siap huni, Griya Asri",
+							"where": "Pamulang",
+							"spec": "LT 72, LB 60, 3 kamar tidur",
+							"price": "Rp 890.000.000",
+							"alt": "Ruang tamu dengan sofa abu-abu, meja kayu, dan lantai kayu terang"
+						}
+					]
+				},
+				{
+					"id": "rent",
+					"label": "Disewa",
+					"rows": [
+						{
+							"photo": "foto-08",
+							"name": "Apartemen studio dekat stasiun",
+							"where": "Pondok Ranji",
+							"spec": "Studio 28 m2, kontrak 12 bulan",
+							"price": "Rp 4.500.000 per bulan",
+							"alt": "Fasad apartemen dengan balkon dan jendela berbingkai biru"
+						},
+						{
+							"photo": "foto-05",
+							"name": "Apartemen 2 kamar, pemandangan kota",
+							"where": "BSD City",
+							"spec": "62 m2, 2 kamar tidur, kontrak 12 bulan",
+							"price": "Rp 9.500.000 per bulan",
+							"alt": "Ruang makan terang dengan jendela besar menghadap laut"
+						},
+						{
+							"photo": "foto-02",
+							"name": "Rumah 2 lantai dekat sekolah",
+							"where": "Bintaro Sektor 9",
+							"spec": "LT 120, LB 150, 3 kamar tidur",
+							"price": "Rp 7.000.000 per bulan",
+							"alt": "Rumah bata dan batu dengan garasi dan halaman melingkar"
+						},
+						{
+							"photo": "foto-06",
+							"name": "Rumah mungil berkebun",
+							"where": "Pamulang",
+							"spec": "LT 72, LB 45, 2 kamar tidur",
+							"price": "Rp 3.500.000 per bulan",
+							"alt": "Ruang tamu dengan sofa abu-abu, meja kayu, dan lantai kayu terang"
+						}
+					]
+				},
+				{
+					"id": "land",
+					"label": "Tanah dan ruko",
+					"rows": [
+						{
+							"photo": "kavling",
+							"name": "Kavling siap bangun, Dahlia Residence",
+							"where": "Serpong",
+							"spec": "120 m2, hadap timur, SHM",
+							"price": "Rp 1.680.000.000",
+							"alt": "Denah kavling dengan ukuran sisi dan arah mata angin"
+						},
+						{
+							"photo": "kavling",
+							"name": "Tanah datar dekat jalan tol",
+							"where": "Pamulang",
+							"spec": "300 m2, lebar depan 12 m, SHM",
+							"price": "Rp 2.700.000.000",
+							"alt": "Denah kavling dengan ukuran sisi dan arah mata angin"
+						},
+						{
+							"photo": "foto-08",
+							"name": "Ruko 3 lantai di jalan utama",
+							"where": "Jl. Ceger Raya",
+							"spec": "LT 84, LB 220, parkir 3 mobil",
+							"price": "Rp 3.900.000.000",
+							"alt": "Fasad bangunan bertingkat dengan balkon dan jendela berbingkai biru"
+						}
+					]
+				}
+			],
+			"cta": "Jadwalkan survei untuk ini",
+			"landSize": "Ukuran sisi dalam meter"
+		},
+		"fees": {
+			"title": "Biaya jasa kami, ditulis terang",
+			"lead": "Tidak ada biaya yang baru muncul di meja notaris. Yang kami tagih hanya yang tertulis di sini.",
+			"rows": [
+				[
+					"Survei didampingi agen",
+					"Gratis"
+				],
+				[
+					"Pendampingan KPR dan simulasi bank",
+					"Gratis"
+				],
+				[
+					"Foto dan video listing eksklusif",
+					"Gratis"
+				],
+				[
+					"Komisi penjualan, dibayar penjual",
+					"2% dari harga jual"
+				],
+				[
+					"Jasa sewa, masing-masing pihak",
+					"5% dari nilai kontrak"
+				],
+				[
+					"Cek sertifikat, PBG, dan PBB",
+					"Rp 1.500.000"
+				]
+			],
+			"note": "Biaya notaris, pajak, dan BPHTB mengikuti tarif resmi. Kami tidak menambahkan apa pun di atasnya.",
+			"folder": {
+				"title": "Map berkas yang kami siapkan",
+				"caption": "Empat dokumen yang paling sering menahan penjualan. Kami periksa sebelum Anda membayar uang muka.",
+				"tags": [
+					"SHM",
+					"PBG",
+					"PBB",
+					"AJB"
+				],
+				"label": "Map berkas dengan empat tab: SHM, PBG, PBB, dan AJB"
+			}
+		},
+		"agents": {
+			"title": "Agen yang tinggal di kawasannya",
+			"lead": "Tanya mereka soal banjir, sinyal, jam macet, dan tetangga. Jawabannya tidak ada di brosur.",
+			"items": [
+				{
+					"name": "Rina Kusuma",
+					"role": "Kepala kantor, Bintaro Sektor 9",
+					"note": "Tinggal di Sektor 9 sejak 2009. Hafal gang mana yang tergenang kalau hujan deras."
+				},
+				{
+					"name": "Dimas Prakoso",
+					"role": "Agen Pondok Aren",
+					"note": "Dulu kontraktor rumah tinggal. Ia akan memeriksa atap dan saluran sebelum Anda bertanya."
+				},
+				{
+					"name": "Bayu Santoso",
+					"role": "Agen Ciputat dan Pamulang",
+					"note": "Paling cepat menjawab pesan. Spesialis rumah pertama dengan KPR."
+				},
+				{
+					"name": "Maya Lestari",
+					"role": "Agen Pondok Indah",
+					"note": "Menangani rumah besar dan sewa jangka panjang untuk keluarga ekspatriat."
+				}
+			],
+			"chat": "Chat {name}",
+			"avatar": "Ilustrasi wajah {name}"
+		},
+		"voice": {
+			"title": "Kata mereka yang sudah pindah",
+			"prev": "Ulasan sebelumnya",
+			"next": "Ulasan berikutnya",
+			"count": "Ulasan {n} dari {total}",
+			"items": [
+				{
+					"quote": "Kami lima kali survei, dan Pak Dimas tidak pernah menekan. Pas ketemu rumah yang cocok, ia justru menyuruh kami cek saluran air dulu. Ternyata benar ada yang perlu diperbaiki, dan penjualnya mau menanggung.",
+					"name": "Wulan dan Hendra",
+					"meta": "Beli rumah di Pondok Aren, Maret 2026"
+				},
+				{
+					"quote": "Berkas KPR saya sempat ditolak sekali. Mbak Rina yang menelepon bank dan menyusun ulang slip gaji. Dua minggu kemudian akad. Saya tidak bayar apa pun untuk bantuan itu.",
+					"name": "Teguh Permana",
+					"meta": "Beli rumah pertama di Pamulang, Juli 2026"
+				},
+				{
+					"quote": "Kontrak sewa apartemen kami dibacakan pelan-pelan, pasal demi pasal. Waktu AC rusak bulan kedua, pemilik langsung memperbaiki karena Bu Maya yang mengurusnya.",
+					"name": "Anisa Rahmawati",
+					"meta": "Sewa apartemen di BSD City, sejak Januari 2026"
+				},
+				{
+					"quote": "Rumah orang tua kami terjual dalam sembilan minggu. Foto listingnya bagus, tapi yang terpenting, calon pembeli yang datang memang serius.",
+					"name": "Keluarga Siregar",
+					"meta": "Jual rumah di Bintaro Sektor 9, September 2026"
+				}
+			],
+			"photoAlt": "Rumah putih dengan atap genteng merah dan halaman rumput luas"
+		},
+		"gallery": {
+			"title": "Yang sudah ditempati",
+			"items": [
+				{
+					"photo": "foto-01",
+					"cap": "Rumah berkolam, Serpong. Terjual Oktober 2026.",
+					"alt": "Rumah putih besar dua lantai dengan kolam renang dan kursi berjemur"
+				},
+				{
+					"photo": "foto-05",
+					"cap": "Apartemen 2 kamar, BSD City. Disewa sejak Januari.",
+					"alt": "Ruang makan terang dengan jendela besar menghadap laut"
+				},
+				{
+					"photo": "foto-06",
+					"cap": "Rumah siap huni, Pamulang. Serah terima kunci Juli.",
+					"alt": "Ruang tamu dengan sofa abu-abu, meja kayu, dan lantai kayu terang"
+				},
+				{
+					"photo": "foto-02",
+					"cap": "Rumah hook, Ciputat. Terjual dalam sembilan minggu.",
+					"alt": "Rumah bata dan batu dengan garasi dan halaman melingkar"
+				}
+			]
+		},
+		"area": {
+			"title": "Wilayah yang kami hafal",
+			"lead": "Kami hanya menjual di tempat yang bisa kami datangi dalam setengah jam.",
+			"from": "rumah mulai",
+			"mapLabel": "Peta sederhana wilayah Bintaro dan sekitarnya dengan enam titik kawasan, jalan tol, dan jalur kereta",
+			"items": [
+				[
+					"Bintaro Sektor 9",
+					"Rp 2,1 M"
+				],
+				[
+					"Pondok Aren",
+					"Rp 1,2 M"
+				],
+				[
+					"Ciputat",
+					"Rp 850 jt"
+				],
+				[
+					"Pamulang",
+					"Rp 780 jt"
+				],
+				[
+					"Serpong",
+					"Rp 1,5 M"
+				],
+				[
+					"BSD City",
+					"Rp 2,5 M"
+				]
+			],
+			"rail": "Jalur kereta",
+			"toll": "Jalan tol"
+		},
+		"visit": {
+			"title": "Jadwalkan survei, gratis",
+			"lead": "Pilih hari dan jam. Agen kami menjemput di lokasi, bukan di kantor.",
+			"name": "Nama Anda",
+			"phone": "Nomor telepon",
+			"interest": "Yang Anda cari",
+			"date": "Tanggal",
+			"slot": "Jam",
+			"note": "Catatan (boleh kosong)",
+			"notePh": "Misalnya: budget Rp 2 M, dekat sekolah",
+			"interests": {
+				"rumah": "Rumah",
+				"apartemen": "Apartemen",
+				"ruko": "Ruko",
+				"tanah": "Tanah",
+				"belum": "Belum tahu"
+			},
+			"slots": [
+				"09.00",
+				"10.30",
+				"13.00",
+				"15.00",
+				"16.30"
+			],
+			"submit": "Kirim permintaan survei",
+			"demo": "Ini demo: tidak ada data yang dikirim. Di situs Anda, tombol ini terhubung ke kantor.",
+			"success": "Permintaan survei diterima. Agen kami menghubungi Anda hari ini.",
+			"office": "Kantor Bintaro",
+			"address": "Jl. Jombang Raya No. 18, Bintaro Sektor 9, Tangerang Selatan",
+			"hours": "Jam buka",
+			"hoursText": [
+				"Senin sampai Sabtu, 09.00 sampai 18.00",
+				"Minggu dengan janji temu"
+			],
+			"tel": "Telepon",
+			"telText": "0812-5521-0318",
+			"wa": "Chat lewat WhatsApp",
+			"waTitle": "Chat WhatsApp (demo)",
+			"waText": "Di situs Anda, tombol ini membuka WhatsApp ke nomor kantor. Pada demo ini tidak ada pesan yang dikirim.",
+			"waClose": "Mengerti",
+			"fluid": "Kilau warna mengikuti kursor"
+		},
+		"faq": {
+			"title": "Yang biasanya ditanyakan",
+			"items": [
+				{
+					"q": "Berapa uang muka yang perlu disiapkan?",
+					"a": "Untuk rumah dengan KPR, umumnya 10 sampai 20 persen dari harga, ditambah biaya notaris, pajak, dan provisi bank sekitar 5 sampai 7 persen. Kami hitung semuanya di awal supaya tidak ada kejutan."
+				},
+				{
+					"q": "Apakah survei dikenai biaya?",
+					"a": "Tidak. Survei selalu gratis, termasuk survei kedua dan ketiga. Agen menjemput di lokasi pada hari dan jam yang Anda pilih."
+				},
+				{
+					"q": "Bagaimana kalau KPR saya ditolak?",
+					"a": "Kami bantu cari penyebabnya dan ajukan ke bank lain bila perlu. Jika tetap tidak lolos, booking fee Anda dikembalikan penuh sesuai perjanjian."
+				},
+				{
+					"q": "Sertifikat rumahnya aman?",
+					"a": "Sebelum tayang, kami cek keaslian sertifikat, status sengketa, PBG, dan tunggakan PBB. Hasilnya bisa Anda baca sebelum membayar booking fee."
+				},
+				{
+					"q": "Bisa menyewa tanpa deposit?",
+					"a": "Deposit biasanya sebesar dua bulan sewa dan dikembalikan saat kontrak selesai, dipotong hanya bila ada kerusakan yang tercatat di berita acara awal."
+				},
+				{
+					"q": "Apakah saya bisa menjual rumah lewat Griya Senja?",
+					"a": "Bisa. Agen kami datang untuk menaksir harga, memotret rumah, lalu menayangkan listing. Komisi hanya dibayar setelah rumah terjual."
+				}
+			]
+		},
+		"footer": {
+			"tag": "Cari rumah di Bintaro, ditemani yang tahu gangnya.",
+			"visit": "Kunjungi kami",
+			"contact": "Hubungi",
+			"social": "Media sosial",
+			"socials": [
+				"Instagram: @griyasenja.id",
+				"Facebook: Griya Senja Properti",
+				"YouTube: Griya Senja Tour"
+			],
+			"email": "halo@griyasenja.id",
+			"legal": "Griya Senja Properti. Terdaftar sebagai perusahaan perantara properti. Buka sejak 2014.",
+			"credit": "Template oleh SumberDev"
+		}
+	}
+}
